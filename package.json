@@ -20,7 +20,7 @@
     "@turnkey/sdk-react": "^5.2.8",
     "@turnkey/webauthn-stamper": "^0.5.1",
     "dotenv": "^17.2.1",
-    "next": "15.4.4",
+    "next": "15.4.10",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
